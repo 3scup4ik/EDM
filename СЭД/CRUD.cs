@@ -60,9 +60,9 @@ namespace СЭД
             {
                 using (SqlConnection conn = new SqlConnection(connectionString))
                 {
-                
-                    string query = @"INSERT INTO [dbo].[user] (id, [user], FIO, datebirth, contact) 
-                         VALUES (@id, @user, @fio, @date, @contact)";
+
+                    string query = @"INSERT INTO [dbo].[user] (id, [user], FIO, datebirth, contact, depid, roleid) 
+                 VALUES (@id, @user, @fio, @date, @contact, @depid, @roleid)";
 
                     SqlCommand cmd = new SqlCommand(query, conn);
 
@@ -72,8 +72,8 @@ namespace СЭД
                     cmd.Parameters.AddWithValue("@fio", txtFIO.Text);
                     cmd.Parameters.AddWithValue("@date", dateTimePicker1.Value);
                     cmd.Parameters.AddWithValue("@contact", txtContact.Text);
-                 // cmd.Parameters.AddWithValue("@depid", numericDepId.Value);
-                 // cmd.Parameters.AddWithValue("@roleid", numericRolled.Value);
+                    cmd.Parameters.AddWithValue("@depid", numericDepId.Value);
+                    cmd.Parameters.AddWithValue("@roleid", numericRolled.Value);
                    
 
                     conn.Open();
@@ -127,10 +127,8 @@ namespace СЭД
                 {
                     using (SqlConnection conn = new SqlConnection(connectionString))
                     {
-                        string query = @"UPDATE [dbo].[user] 
-                         SET [user] = @user, FIO = @fio, datebirth = @date, 
-                             contact = @contact
-                         WHERE id = @id";
+                        string query = @"INSERT INTO [dbo].[user] ([user], FIO, datebirth, contact, depid, roleid) 
+                 VALUES (@user, @fio, @date, @contact, @depid, @roleid)";
 
                         SqlCommand cmd = new SqlCommand(query, conn);
 
@@ -142,8 +140,8 @@ namespace СЭД
                         cmd.Parameters.AddWithValue("@fio", txtFIO.Text);
                         cmd.Parameters.AddWithValue("@date", dateTimePicker1.Value);
                         cmd.Parameters.AddWithValue("@contact", txtContact.Text);
-                     // cmd.Parameters.AddWithValue("@depid", numericDepId.Value);
-                     // cmd.Parameters.AddWithValue("@roleid", numericRolled.Value);
+                        cmd.Parameters.AddWithValue("@depid", numericDepId.Value);
+                        cmd.Parameters.AddWithValue("@roleid", numericRolled.Value);
 
                         conn.Open();
                         int result = cmd.ExecuteNonQuery();
@@ -191,6 +189,11 @@ namespace СЭД
             {
                 MessageBox.Show("Ошибка при удалении: " + ex.Message);
             }
+        }
+
+        private void CRUD_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }

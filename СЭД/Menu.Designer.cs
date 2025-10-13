@@ -32,6 +32,9 @@
             this.openToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.connectionToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.zxcToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.disconnectedToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.documentBindingToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.complexBindingToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -49,7 +52,10 @@
             // 
             this.openToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.connectionToolStripMenuItem,
-            this.zxcToolStripMenuItem});
+            this.zxcToolStripMenuItem,
+            this.disconnectedToolStripMenuItem,
+            this.documentBindingToolStripMenuItem,
+            this.complexBindingToolStripMenuItem});
             this.openToolStripMenuItem.Name = "openToolStripMenuItem";
             this.openToolStripMenuItem.Size = new System.Drawing.Size(48, 20);
             this.openToolStripMenuItem.Text = "Open";
@@ -67,6 +73,27 @@
             this.zxcToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.zxcToolStripMenuItem.Text = "CRUD";
             this.zxcToolStripMenuItem.Click += new System.EventHandler(this.zxcToolStripMenuItem_Click);
+            // 
+            // disconnectedToolStripMenuItem
+            // 
+            this.disconnectedToolStripMenuItem.Name = "disconnectedToolStripMenuItem";
+            this.disconnectedToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.disconnectedToolStripMenuItem.Text = "Disconnected";
+            this.disconnectedToolStripMenuItem.Click += new System.EventHandler(this.disconnectedToolStripMenuItem_Click);
+            // 
+            // documentBindingToolStripMenuItem
+            // 
+            this.documentBindingToolStripMenuItem.Name = "documentBindingToolStripMenuItem";
+            this.documentBindingToolStripMenuItem.Size = new System.Drawing.Size(194, 22);
+            this.documentBindingToolStripMenuItem.Text = "UserBinding";
+            this.documentBindingToolStripMenuItem.Click += new System.EventHandler(this.documentBindingToolStripMenuItem_Click);
+            // 
+            // complexBindingToolStripMenuItem
+            // 
+            this.complexBindingToolStripMenuItem.Name = "complexBindingToolStripMenuItem";
+            this.complexBindingToolStripMenuItem.Size = new System.Drawing.Size(194, 22);
+            this.complexBindingToolStripMenuItem.Text = "UserDocumentBinding";
+            this.complexBindingToolStripMenuItem.Click += new System.EventHandler(this.complexBindingToolStripMenuItem_Click);
             // 
             // Menu
             // 
@@ -90,5 +117,8 @@
         private System.Windows.Forms.ToolStripMenuItem openToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem connectionToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem zxcToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem disconnectedToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem documentBindingToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem complexBindingToolStripMenuItem;
     }
 }

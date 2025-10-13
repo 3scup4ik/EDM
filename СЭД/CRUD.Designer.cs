@@ -39,6 +39,7 @@
             this.groupBox3 = new System.Windows.Forms.GroupBox();
             this.btnCount = new System.Windows.Forms.Button();
             this.btnShow = new System.Windows.Forms.Button();
+            this.btnUpdate = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.numericEmployeeId)).BeginInit();
@@ -128,7 +129,7 @@
             this.label7.AutoSize = true;
             this.label7.Location = new System.Drawing.Point(235, 74);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(39, 13);
+            this.label7.Size = new System.Drawing.Size(35, 13);
             this.label7.TabIndex = 11;
             this.label7.Text = "Роль:";
             // 
@@ -160,7 +161,7 @@
             this.label5.AutoSize = true;
             this.label5.Location = new System.Drawing.Point(6, 74);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(56, 13);
+            this.label5.Size = new System.Drawing.Size(59, 13);
             this.label5.TabIndex = 7;
             this.label5.Text = "Контакты:";
             // 
@@ -176,7 +177,7 @@
             this.label4.AutoSize = true;
             this.label4.Location = new System.Drawing.Point(6, 48);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(39, 13);
+            this.label4.Size = new System.Drawing.Size(36, 13);
             this.label4.TabIndex = 5;
             this.label4.Text = "Дата:";
             // 
@@ -253,15 +254,27 @@
             this.btnShow.UseVisualStyleBackColor = true;
             this.btnShow.Click += new System.EventHandler(this.btnShow_Click);
             // 
-            // Form1
+            // btnUpdate
+            // 
+            this.btnUpdate.Location = new System.Drawing.Point(600, 380);
+            this.btnUpdate.Name = "btnUpdate";
+            this.btnUpdate.Size = new System.Drawing.Size(120, 30);
+            this.btnUpdate.TabIndex = 16;
+            this.btnUpdate.Text = "Изменить запись";
+            this.btnUpdate.UseVisualStyleBackColor = true;
+            this.btnUpdate.Click += new System.EventHandler(this.btnUpdate_Click);
+            // 
+            // CRUD
             // 
             this.ClientSize = new System.Drawing.Size(784, 461);
             this.Controls.Add(this.groupBox3);
             this.Controls.Add(this.groupBox2);
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.dataGridView1);
-            this.Name = "Form1";
-            this.Text = "Управление работниками";
+            this.Controls.Add(this.btnUpdate);
+            this.Name = "CRUD";
+            this.Text = " ";
+            this.Load += new System.EventHandler(this.CRUD_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
@@ -272,18 +285,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.numericDepId)).EndInit();
             this.groupBox3.ResumeLayout(false);
             this.ResumeLayout(false);
-            // 
-            // btnUpdate
-            // 
-            this.btnUpdate = new System.Windows.Forms.Button();
-            this.btnUpdate.Location = new System.Drawing.Point(600, 380);
-            this.btnUpdate.Name = "btnUpdate";
-            this.btnUpdate.Size = new System.Drawing.Size(120, 30);
-            this.btnUpdate.TabIndex = 16;
-            this.btnUpdate.Text = "Изменить запись";
-            this.btnUpdate.UseVisualStyleBackColor = true;
-            this.btnUpdate.Click += new System.EventHandler(this.btnUpdate_Click);
-            this.Controls.Add(this.btnUpdate);
+
         }
 
         #endregion

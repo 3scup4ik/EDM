@@ -28,5 +28,23 @@ namespace СЭД
             CRUD f = new CRUD();
             f.Show();
         }
+
+        private void disconnectedToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Disconnected f = new Disconnected();
+            f.Show();
+        }
+
+        private void documentBindingToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            UserBinding f = new UserBinding();
+            f.Show();
+        }
+
+        private void complexBindingToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            UserDepartmentBinding f = new UserDepartmentBinding();
+            f.Show();
+        }
     }
 }
