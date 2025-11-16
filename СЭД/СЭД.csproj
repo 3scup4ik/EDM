@@ -60,8 +60,29 @@
     <Reference Include="System.Net.Http" />
     <Reference Include="System.Windows.Forms" />
     <Reference Include="System.Xml" />
+    <Reference Include="Библиотек классов СЭД">
+      <HintPath>..\..\Библиотек классов СЭД\Библиотек классов СЭД\bin\Debug\Библиотек классов СЭД.dll</HintPath>
+    </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="ClassTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ClassTest.Designer.cs">
+      <DependentUpon>ClassTest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ClassTest2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ClassTest2.Designer.cs">
+      <DependentUpon>ClassTest2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDataView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDataView.Designer.cs">
+      <DependentUpon>FormDataView.cs</DependentUpon>
+    </Compile>
     <Compile Include="UserDepartmentBinding.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -112,6 +133,15 @@
     <Compile Include="RoleLookup.Designer.cs">
       <DependentUpon>RoleLookup.cs</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="ClassTest.resx">
+      <DependentUpon>ClassTest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ClassTest2.resx">
+      <DependentUpon>ClassTest2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDataView.resx">
+      <DependentUpon>FormDataView.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="UserDepartmentBinding.resx">
       <DependentUpon>UserDepartmentBinding.cs</DependentUpon>
     </EmbeddedResource>

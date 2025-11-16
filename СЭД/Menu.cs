@@ -46,5 +46,23 @@ namespace СЭД
             UserDepartmentBinding f = new UserDepartmentBinding();
             f.Show();
         }
+
+        private void dataViewToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            FormDataView f = new FormDataView();
+            f.Show();
+        }
+
+        private void classToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            ClassTest f = new ClassTest();
+            f.Show();
+        }
+
+        private void classTest2ToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            ClassTest2 f = new ClassTest2();
+            f.Show();
+        }
     }
 }
